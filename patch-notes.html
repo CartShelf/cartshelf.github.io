@@ -40,7 +40,7 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <!-- Design Patch notes. Draft, not published. The name is set in ONE place: the line below. The video shows the name too and would have to be remade. -->
 <script>var NAME = "CartShelf";</script>
 <body><button type="button" id="theme" class="theme">Light / dark</button><main class="wrap notes"><a class="back" href="./">Back to the shelf</a><section><h1>Patch notes</h1>
-<p>What changed for players, newest first. Everything here is in a test build that was made, or in the main code where it says so. Test builds are not public releases. Each line says where: <b>PC</b> (Windows), <b>Handheld</b> (Knulli), <b>Android</b> (phones), <b>Google TV</b> (beta).</p>
+<p>What changed for players, newest first. Everything here is in a test build that was made, or in the main code where it says so. Test builds are not public releases. Each line says where: <b>PC</b> (Windows), <b>Handheld</b> (Knulli), <b>Android</b> (phones).</p>
 <p>The app was called RetroShelf until 2026-11-28; it is now <b><span class="n">The app</span></b>, and the notes below use the new name.</p>
 </section><section><h2>Coming next</h2>
 <p>Written or being worked on, <b>not finished testing and not in the builds below</b>. Plans can change.</p>
@@ -52,7 +52,6 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b>PC, Handheld, Android:</b> safer settings files, so a file that can't be read for a moment doesn't cost you your settings</li>
 <li><b>PC, Handheld, Android:</b> play time that leaves out the hours a device was asleep</li>
 <li><b>PC:</b> a controller that drops while <span class="n">The app</span> is opening it no longer ends <span class="n">The app</span></li>
-<li><b>Google TV:</b> faster pictures and fewer questions about cores (in testing: a separate test build works on one TV)</li>
 </ul>
 </section><section><h2>Known issues</h2>
 <ul>
@@ -61,24 +60,21 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b>PC:</b> full screen always goes to the first display. Video clips on labels look soft.</li>
 <li><b>PC:</b> a controller that comes or goes can interrupt another one.</li>
 <li><b>PC, Handheld, Android:</b> play time can count hours when the device was asleep with a game open.</li>
-<li><b>Android, Google TV:</b> video clips don't play yet.</li>
+<li><b>Android:</b> video clips don't play yet.</li>
 <li><b>Android:</b> tried on one phone only. Games of two systems did not start in our test there.</li>
-<li><b>Google TV:</b> beta, tried on one TV. The faster picture may come too late and leave the slower one. A question about a core can come again. Use a separate 32-bit app; the newest disc systems don't run on it.</li>
 <li><b>Handheld:</b> the first start after an update is slower than the ones after it.</li>
 </ul>
 </section><section><h2>2026-11-23, evening: main code</h2>
-<p><i>Android 20039, Google TV 20040. Not in a Windows or Handheld build yet.</i></p>
+<p><i>Android 20039. Not in a Windows or Handheld build yet.</i></p>
 <ul>
 <li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> as the desktop background, on a display you choose (off; see Known issues)</li>
 <li><b class="k New">New</b> <span class="w">PC, Android</span> Shuffle can deal colours too</li>
 <li><b class="k New">New</b> <span class="w">Android</span> the Cart Editor and the Desk Editor made for fingers; pinch and turn a sticker</li>
-<li><b class="k New">New</b> <span class="w">Android, Google TV</span> a list of the cores your games need; a TV asks before a core's first game</li>
-<li><b class="k Better">Better</b> <span class="w">Google TV</span> the picture fills the screen, and the remote is treated as a remote</li>
+<li><b class="k New">New</b> <span class="w">Android</span> a list of the cores your games need</li>
 <li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> the settings check covers more pages, shows how far it is, and can be stopped</li>
-<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> RetroArch is started once more when it gave the screen back or never took it</li>
 <li><b class="k Fixed">Fixed</b> <span class="w">PC</span> the Scrape Helper's window opens in the middle of the screen, so its buttons stay in view</li>
 </ul>
-</section><section><h2>2026-11-23, afternoon: Windows 0.2.17, Handheld update, Android 20037, Google TV 20038</h2>
+</section><section><h2>2026-11-23, afternoon: Windows 0.2.17, Handheld update, Android 20037</h2>
 <ul>
 <li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> console colours, with a Console Editor; the bottom bar and the drawn console follow</li>
 <li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> cart finishes Matte, Glossy, Clear (with a board inside) and Glitter; carts in their console's colours</li>
@@ -88,12 +84,10 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b class="k New">New</b> <span class="w">Handheld</span> a switch for Syncthing (off until you turn it on, asks first)</li>
 <li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> a help page on having the same saves on several devices</li>
 <li><b class="k New">New</b> <span class="w">Android</span> hold a game for its menu, a Sort button, thumb buttons and flicks</li>
-<li><b class="k New">New</b> <span class="w">Google TV</span> hold OK for a game's menu, hints that fit a remote, a question before switching games so the last save isn't lost</li>
 <li><b class="k Better">Better</b> <span class="w">Handheld</span> stickers on carts are placed ahead of time, so the first one no longer makes a hitch</li>
-<li><b class="k Fixed">Fixed</b> <span class="w">Android, Google TV</span> glitter and solid carts are no longer see-through</li>
-<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> "Did it start?" no longer comes up where no button can reach it</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Android</span> glitter and solid carts are no longer see-through</li>
 </ul>
-</section><section><h2>2026-11-23, midday: Windows 0.2.16, Android 20035, Google TV 20036</h2>
+</section><section><h2>2026-11-23, midday: Windows 0.2.16, Android 20035</h2>
 <ul>
 <li><b class="k New">New</b> <span class="w">Android</span> Add games over Wi-Fi, from a browser on your own network, with a PIN</li>
 <li><b class="k New">New</b> <span class="w">PC, Android</span> star sticker for favorites, time played after a game, a stamp for a new award, the cart travels into the Cart Editor, the console wakes up, the desk lamp, the slot's door</li>
@@ -105,7 +99,6 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b class="k Better">Better</b> <span class="w">Android</span> two corners held for 5 seconds unlock Kiosk mode; upright, the shelf sits low with its buttons at the top</li>
 <li><b class="k Better">Better</b> <span class="w">PC</span> full screen fills a 16:10 display</li>
 <li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> the bottom bar never shows on the Systems page</li>
-<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> a crash right after the logo, and a missing file permission page that stopped it</li>
 <li><b class="k Fixed">Fixed</b> <span class="w">Android</span> the cart comes out of the slot however the emulator ended</li>
 </ul>
 </section><section><h2>2026-11-23, morning: Windows 0.2.15, Android 20030</h2>
