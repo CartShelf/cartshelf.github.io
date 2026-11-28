@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Your games, back on the shelf</title>
+<meta name="description" content="A shelf for your own games. Pick a cart, watch it slide into the slot, and play."><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzNhMjYxYSIvPjxnPjxyZWN0IHg9IjYiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZTA1ODRiIi8+PHJlY3QgeD0iMTEiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZjBiNDRjIi8+PHJlY3QgeD0iMTYiIHk9IjExIiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzRmYTg4YSIvPjxyZWN0IHg9IjIxIiB5PSIxMCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIGZpbGw9IiM1NTgwYzkiLz48cmVjdCB4PSI0IiB5PSIyMyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjIiIGZpbGw9IiNmNGVhZDgiLz48L2c+PC9zdmc+"><style>:root{color-scheme:light;--bg:#f9f5ed;--fg:#33251a;--soft:#6d5a49;--card:#fffdf8;--line:#e0d2bd;--accent:#8a4b1c;--on:#fffaf0;--w1:#7a4d2c;--w2:#5a351c;--w3:#8f5f39}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}}:root[data-theme=dark]{color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+img,video{max-width:100%}ul{list-style:none;margin:0;padding:0}h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}p{margin:.5em 0}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 20px}section{scroll-margin-top:20px}
+a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.video{margin:0}.video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--card)}figcaption,small{color:var(--soft);font-size:14px}
+.buttons{display:flex;flex-wrap:wrap;gap:16px}.buttons>div{display:flex;flex-direction:column;gap:6px;align-items:center}
+.btn{font-family:inherit;font-size:17px;font-weight:600;line-height:1;min-height:50px;padding:0 24px;border-radius:12px;border:2px dashed var(--accent);background:transparent;color:var(--fg);cursor:not-allowed}.btn.main{background:var(--accent);color:var(--on)}
+.theme{position:absolute;top:14px;right:16px;z-index:9;font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+summary{cursor:pointer;font-weight:600;min-height:48px;padding:8px 0;line-height:1.35;display:flex;align-items:center;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary:before{content:"+";color:var(--accent);font-size:24px;line-height:1;flex:none;width:20px}details[open] summary:before{content:"-"}details p{margin:0 0 16px 30px}
+details{border-bottom:1px solid var(--line)}mark{background:#f3d37a;color:#241a08;padding:0 5px;border-radius:4px}footer{color:var(--soft);font-size:15px;padding:40px 20px 60px;text-align:center}
+.only-dark{display:none!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .only-light{display:none!important}:root:not([data-theme=light]) .only-dark{display:block!important}}
+:root[data-theme=dark] .only-light{display:none!important}:root[data-theme=dark] .only-dark{display:block!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+.hero{padding:84px 0 0;text-align:center;background:radial-gradient(60% 70% at 50% 20%,color-mix(in srgb,var(--accent) 16%,transparent),transparent)}
+.brand{letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent);font-size:15px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,7vw,74px);margin:12px 0}.lead{font-size:20px;max-width:600px;margin:0 auto 34px;color:var(--soft)}
+.carts{display:flex;justify-content:center;align-items:flex-end;gap:18px;padding:0 20px;max-width:1080px;margin:0 auto}.carts li{flex:1 1 0;max-width:170px;min-width:0}
+.cart{display:flex;flex-direction:column;min-height:150px;padding:8px 12px 14px;border-radius:14px 14px 5px 5px;text-decoration:none;color:#33251a;background:linear-gradient(100deg,rgba(255,255,255,.22),transparent 30%,rgba(0,0,0,.18)),var(--c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.18),0 8px 10px -4px rgba(0,0,0,.4);transition:transform .22s ease-out}
+.cart i{font-style:italic;font-weight:700;font-size:13px;line-height:1.2;color:#fff;text-align:center;padding:4px 0 8px}.cart>span{flex:1;display:grid;place-items:center;background:#fdf6e6;border-radius:6px;font:700 18px/1.2 Georgia,serif;text-align:center;padding:10px 4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.cart:hover,.cart:focus-visible{transform:translateY(-12px)}
+.plank{height:34px;border-radius:4px;background:repeating-linear-gradient(91deg,transparent 0 22px,rgba(0,0,0,.09) 22px 24px,transparent 24px 61px),linear-gradient(var(--w3),var(--w1) 30%,var(--w2));box-shadow:0 14px 18px -8px rgba(0,0,0,.45)}
+section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,40px);margin-bottom:22px}.frame{padding:14px;border-radius:14px;background:linear-gradient(160deg,var(--w3),var(--w1) 45%,var(--w2));box-shadow:0 16px 30px -14px rgba(0,0,0,.5)}.frame video{border-radius:6px}
+.frame+p,.note{color:var(--soft)}.frame figcaption{color:#f7e9d4;padding-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:18px}.grid li,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}.grid h3{font:700 20px/1.25 Georgia,serif}
+.badge{display:inline-block;margin-top:8px;padding:2px 12px;border-radius:99px;background:color-mix(in srgb,var(--accent) 16%,var(--card));font-weight:600;font-size:14px}.badge.beta{background:#f0b44c;color:#2b1a05}
+.get .buttons{justify-content:center}.get{text-align:center}
+@media(max-width:640px){.carts{flex-wrap:wrap;gap:14px 10px}.carts li{flex:0 0 calc(33.33% - 7px);max-width:none}.cart{min-height:112px;padding:5px 7px 9px}.cart>span{font-size:15px}.cart i{font-size:11px}.hero{padding-top:76px}section{padding-top:48px}}
+
+.notes{max-width:820px;padding-top:70px}.notes section{padding:34px 0 0}.notes h1{font-size:clamp(34px,6vw,56px)}.notes h2{font-size:26px;margin-bottom:12px;padding-top:14px;border-top:10px solid var(--w1);border-radius:4px}
+.notes li{padding:9px 0;border-bottom:1px solid var(--line)}.k{display:inline-block;min-width:62px;text-align:center;padding:1px 9px;border-radius:99px;font-size:14px;color:#fff}.k.New{background:#2f6b4f}.k.Better{background:#2f659e}.k.Fixed{background:#8a4b1c}.w{color:var(--soft);font-size:15px;margin-right:4px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}.notes i{color:var(--soft)}
+</style></head>
+<!-- Design Patch notes. Draft, not published. The name is set in ONE place: the line below. The video shows the name too and would have to be remade. -->
+<script>var NAME = "CartShelf";</script>
+<body><button type="button" id="theme" class="theme">Light / dark</button><main class="wrap notes"><a class="back" href="./">Back to the shelf</a><section><h1>Patch notes</h1>
+<p>What changed for players, newest first. Everything here is in a test build that was made, or in the main code where it says so. Test builds are not public releases. Each line says where: <b>PC</b> (Windows), <b>Handheld</b> (Knulli), <b>Android</b> (phones), <b>Google TV</b> (beta).</p>
+<p>The app was called RetroShelf until 2026-11-28; it is now <b><span class="n">The app</span></b>, and the notes below use the new name.</p>
+</section><section><h2>Coming next</h2>
+<p>Written or being worked on, <b>not finished testing and not in the builds below</b>. Plans can change.</p>
+<ul>
+<li><b>PC:</b> fixes for <span class="n">The app</span> as the desktop background, with several displays, docking and sleep</li>
+<li><b>PC:</b> the screens may turn off again when you leave <span class="n">The app</span> alone</li>
+<li><b>PC:</b> sharper video clips on labels</li>
+<li><b>PC, later Android:</b> sharper carts, labels and consoles</li>
+<li><b>PC, Handheld, Android:</b> safer settings files, so a file that can't be read for a moment doesn't cost you your settings</li>
+<li><b>PC, Handheld, Android:</b> play time that leaves out the hours a device was asleep</li>
+<li><b>PC:</b> a controller that drops while <span class="n">The app</span> is opening it no longer ends <span class="n">The app</span></li>
+<li><b>Google TV:</b> faster pictures and fewer questions about cores (in testing: a separate test build works on one TV)</li>
+</ul>
+</section><section><h2>Known issues</h2>
+<ul>
+<li><b>PC:</b> the desktop background is off by default and not ready: it can turn itself off or lose its place when displays change.</li>
+<li><b>PC:</b> while <span class="n">The app</span> is open, the screens don't go off and Windows doesn't lock by itself.</li>
+<li><b>PC:</b> full screen always goes to the first display. Video clips on labels look soft.</li>
+<li><b>PC:</b> a controller that comes or goes can interrupt another one.</li>
+<li><b>PC, Handheld, Android:</b> play time can count hours when the device was asleep with a game open.</li>
+<li><b>Android, Google TV:</b> video clips don't play yet.</li>
+<li><b>Android:</b> tried on one phone only. Games of two systems did not start in our test there.</li>
+<li><b>Google TV:</b> beta, tried on one TV. The faster picture may come too late and leave the slower one. A question about a core can come again. Use a separate 32-bit app; the newest disc systems don't run on it.</li>
+<li><b>Handheld:</b> the first start after an update is slower than the ones after it.</li>
+</ul>
+</section><section><h2>2026-11-23, evening: main code</h2>
+<p><i>Android 20039, Google TV 20040. Not in a Windows or Handheld build yet.</i></p>
+<ul>
+<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> as the desktop background, on a display you choose (off; see Known issues)</li>
+<li><b class="k New">New</b> <span class="w">PC, Android</span> Shuffle can deal colours too</li>
+<li><b class="k New">New</b> <span class="w">Android</span> the Cart Editor and the Desk Editor made for fingers; pinch and turn a sticker</li>
+<li><b class="k New">New</b> <span class="w">Android, Google TV</span> a list of the cores your games need; a TV asks before a core's first game</li>
+<li><b class="k Better">Better</b> <span class="w">Google TV</span> the picture fills the screen, and the remote is treated as a remote</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> the settings check covers more pages, shows how far it is, and can be stopped</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> RetroArch is started once more when it gave the screen back or never took it</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">PC</span> the Scrape Helper's window opens in the middle of the screen, so its buttons stay in view</li>
+</ul>
+</section><section><h2>2026-11-23, afternoon: Windows 0.2.17, Handheld update, Android 20037, Google TV 20038</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> console colours, with a Console Editor; the bottom bar and the drawn console follow</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> cart finishes Matte, Glossy, Clear (with a board inside) and Glitter; carts in their console's colours</li>
+<li><b class="k New">New</b> <span class="w">PC</span> a game you started rests in the bar's slot; come back and press A to return to it</li>
+<li><b class="k New">New</b> <span class="w">PC</span> right click a cart for its own menu; a button set-up for each controller</li>
+<li><b class="k New">New</b> <span class="w">Handheld</span> more of the small motions: star sticker, time played, stamp for a new award, letter tab, the console waking up, the slot's door</li>
+<li><b class="k New">New</b> <span class="w">Handheld</span> a switch for Syncthing (off until you turn it on, asks first)</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> a help page on having the same saves on several devices</li>
+<li><b class="k New">New</b> <span class="w">Android</span> hold a game for its menu, a Sort button, thumb buttons and flicks</li>
+<li><b class="k New">New</b> <span class="w">Google TV</span> hold OK for a game's menu, hints that fit a remote, a question before switching games so the last save isn't lost</li>
+<li><b class="k Better">Better</b> <span class="w">Handheld</span> stickers on carts are placed ahead of time, so the first one no longer makes a hitch</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Android, Google TV</span> glitter and solid carts are no longer see-through</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> "Did it start?" no longer comes up where no button can reach it</li>
+</ul>
+</section><section><h2>2026-11-23, midday: Windows 0.2.16, Android 20035, Google TV 20036</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">Android</span> Add games over Wi-Fi, from a browser on your own network, with a PIN</li>
+<li><b class="k New">New</b> <span class="w">PC, Android</span> star sticker for favorites, time played after a game, a stamp for a new award, the cart travels into the Cart Editor, the console wakes up, the desk lamp, the slot's door</li>
+<li><b class="k New">New</b> <span class="w">PC</span> a deleted game falls into a bin</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> L2 / R2 jump by the way the shelf is sorted</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld, Android</span> Add a system, with a "+" at the end of the Systems page; an empty shelf shows outlines and a plus</li>
+<li><b class="k New">New</b> <span class="w">PC, Android</span> carts hop to their new places when you sort</li>
+<li><b class="k Better">Better</b> <span class="w">Android</span> big keys for names and log-ins; a calmer drag; the launch page is centred; the screen turns with the phone</li>
+<li><b class="k Better">Better</b> <span class="w">Android</span> two corners held for 5 seconds unlock Kiosk mode; upright, the shelf sits low with its buttons at the top</li>
+<li><b class="k Better">Better</b> <span class="w">PC</span> full screen fills a 16:10 display</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> the bottom bar never shows on the Systems page</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Google TV</span> a crash right after the logo, and a missing file permission page that stopped it</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Android</span> the cart comes out of the slot however the emulator ended</li>
+</ul>
+</section><section><h2>2026-11-23, morning: Windows 0.2.15, Android 20030</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">PC</span> move a game to the Recycle Bin; "Uninstall in Steam..."; remove your own programs</li>
+<li><b class="k New">New</b> <span class="w">PC, Android</span> motions Full, Calm or Off: sliding messages, stretching dots, rolling values, a gliding highlight, stepping pages, a wave on rescan</li>
+<li><b class="k New">New</b> <span class="w">Android</span> search with big keys; "Did it start?" when an emulator comes straight back</li>
+<li><b class="k New">New</b> <span class="w">PC</span> a guide in the Scrape Helper for using your own video clips; your own clips always win</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> button hints never reach the clock or the battery</li>
+<li><b class="k Better">Better</b> <span class="w">Android</span> a shelf drag steps sooner and a short swipe moves one</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Android</span> Loading ends when the emulator gives the screen back (it could stay up to 20 seconds)</li>
+</ul>
+</section><section><h2>2026-11-23, night: Windows 0.2.13 and 0.2.14, Handheld update, Android 20025 to 20026</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">PC, Android</span> mixed shelves at real-life sizes; Shuffle shapes deals every game a cart or disc of its own</li>
+<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> pauses when it is hidden; new walnut icons, one for the Scrape Helper too</li>
+<li><b class="k New">New</b> <span class="w">Android</span> a START menu for fingers, our own icon and start picture, Jump back in as a list</li>
+<li><b class="k New">New</b> <span class="w">Android</span> choose the ROM folder in the app, with steps before the first game and a reason when none are found</li>
+<li><b class="k Better">Better</b> <span class="w">Android</span> much faster drawing; coming back doesn't draw everything again</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> <span class="n">The app</span> says so when a change can't be saved</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Android</span> games get their launch details, also with RetroArch from the Play Store</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">PC, Handheld, Android</span> "Use for all" on the colour page changes only the colours</li>
+<li><b class="k Fixed">Fixed</b> <span class="w">Handheld</span> a picked cart shape no longer respaces All Games, Favorites and others</li>
+</ul>
+</section><section><h2>2026-11-22: Windows up to 0.2.12, first Android tests</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> for Windows, with your installed Steam, Epic and Minecraft games and eight newer systems, started in your own emulators. It can read an ES-DE setup without changing it</li>
+<li><b class="k New">New</b> <span class="w">PC</span> an installer, a window / borderless / full screen choice, and mouse control</li>
+<li><b class="k New">New</b> <span class="w">PC</span> Steam trailers and Epic covers on the shelf, each with its own switch</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld</span> folders of your own, All Games and New Games shelves, play time, filters, stars and play status</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld</span> quick switcher (hold START), Random game, Hide a game, Info page, Play stats, Backup &amp; restore</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld</span> any cart or disc shape per game or shelf; labels that fit every shape</li>
+<li><b class="k New">New</b> <span class="w">PC, Handheld</span> RetroAchievements progress, Kiosk mode, a screensaver</li>
+<li><b class="k New">New</b> <span class="w">Handheld</span> Resume or Start over; stream games from a PC you paired (Moonlight)</li>
+<li><b class="k New">New</b> <span class="w">Handheld, PC</span> two more systems</li>
+<li><b class="k New">New</b> <span class="w">PC</span> the Scrape Helper guides you step by step</li>
+<li><b class="k New">New</b> <span class="w">Android</span> the first full test app, starting games in RetroArch or some standalone emulators</li>
+<li><b class="k Better">Better</b> <span class="w">PC</span> drawn at 1280x720 and lighter on the computer when the screen stands still</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> carts and consoles carry <span class="n">The app</span> wording only</li>
+<li><b class="k Better">Better</b> <span class="w">Handheld</span> quicker start, smoother pages, and Wi-Fi no longer freezes the screen</li>
+</ul>
+</section><section><h2>2026-11-21: the first code in this history</h2>
+<ul>
+<li><b class="k New">New</b> <span class="w">Handheld</span> five more systems, each with its own cart, disc, card or floppy</li>
+<li><b class="k New">New</b> <span class="w">Handheld</span> a loading screen on the desk that says why when a game doesn't start</li>
+<li><b class="k New">New</b> <span class="w">PC</span> the first Windows builds were begun; ROM Tools can check a library</li>
+<li><b class="k Better">Better</b> <span class="w">Handheld</span> every cart and console is drawn in code; older generated art is gone</li>
+<li><b class="k Better">Better</b> <span class="w">Handheld</span> the START menu has eight tiles and no scrolling pages</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> a check tries every <span class="n">The app</span> setting on a copy of your settings</li></ul></section></main><footer><p><span class="n">The app</span>. Questions and bug reports: <a href="https://github.com/CartShelf/CartShelf/issues">GitHub Issues</a></p><p>This page uses no cookies and no trackers. GitHub, which hosts it, keeps the IP addresses of visitors in its logs.</p></footer><script>document.querySelectorAll('.n').forEach(function(e){e.textContent=NAME});document.title=NAME+': your games, back on the shelf';
+(function(){var r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':mq.matches}
+function vids(){var n=dark()?'only-dark':'only-light';document.querySelectorAll('video').forEach(function(v){if(v.classList.contains(n)&&!calm.matches){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})}
+document.getElementById('theme').addEventListener('click',function(){r.setAttribute('data-theme',dark()?'light':'dark');vids()});
+if(mq.addEventListener)mq.addEventListener('change',vids);vids()})();</script></body></html>
