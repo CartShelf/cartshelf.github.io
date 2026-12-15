@@ -72,6 +72,14 @@ a{color:var(--accent)}a.btn{display:inline-flex;align-items:center;text-decorati
 <section><h2>Update</h2>
 <p>From 0.9.9 on, CartShelf updates itself over Wi-Fi: <b>START &gt; System &gt; System Information &gt; Check for update</b>. Or install a newer zip the same way as above. Your settings, favorites and art stay in <code>system/cartshelf/</code>.</p></section>
 
+<section><h2>Add games over Wi-Fi</h2>
+<p>No card swapping, no folders to match. In CartShelf: <b>START &gt; Controls &amp; Wi-Fi &gt; File sharing</b>, turn it on and pick how long it stays on.</p><ol>
+<li>On a PC or phone on the same Wi-Fi, open <code>\\&lt;handheld's IP&gt;\Drop games here</code> (the address shows on the File sharing row). Log in as <code>root</code>, password <code>linux</code>.<br><small>Windows: type it into File Explorer's address bar. Mac: Finder &gt; Go &gt; Connect to Server, <code>smb://&lt;IP&gt;</code>. Phone: any file app that opens SMB shares.</small></li>
+<li>Drag your games into that one folder, loose or in folders, zipped or not.</li>
+<li>A few seconds after each copy finishes, CartShelf puts every game on its shelf by itself. If it can't tell which system a file is for, it asks on the handheld, with its best guess picked.</li>
+</ol>
+<p>What happened to each file is listed in <code>What happened.txt</code> in that folder. Files that aren't games stay there; nothing is ever deleted. BIOS files go to <code>bios/</code> only when Knulli knows them. Turn File sharing off when you're done: anyone on that Wi-Fi can reach your files while it's on.</p></section>
+
 <section><h2>Something wrong?</h2>
 <p>Run <b>CartShelf Diagnostics</b> from Ports. Log files are in <code>system/cartshelf/</code>; read one before you share it. Then tell us on <a href="https://github.com/CartShelf/CartShelf/issues">GitHub Issues</a>.</p></section>
 
