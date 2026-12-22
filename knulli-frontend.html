@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; media-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><title>CartShelf, a Knulli front end for the Anbernic RG SP</title>
+<meta name="description" content="CartShelf is a free, open source front end for Knulli. It shows your games as 3D cartridges and discs on a shelf, and starts them with the emulators Knulli already has."><link rel="canonical" href="https://cartshelf.app/knulli-frontend.html"><meta property="og:title" content="CartShelf, a Knulli front end for the Anbernic RG SP"><meta property="og:description" content="CartShelf is a free, open source front end for Knulli. It shows your games as 3D cartridges and discs on a shelf, and starts them with the emulators Knulli already has."><meta property="og:type" content="website"><meta property="og:site_name" content="CartShelf"><meta property="og:url" content="https://cartshelf.app/knulli-frontend.html">
+<meta property="og:image" content="https://cartshelf.app/social-preview.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta property="og:image:alt" content="CartShelf: game cartridges on a shelf"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="favicon.png">
+<style>:root{color-scheme:light;--bg:#f9f5ed;--fg:#33251a;--soft:#6d5a49;--card:#fffdf8;--line:#e0d2bd;--accent:#8a4b1c;--on:#fffaf0;--w1:#7a4d2c;--w2:#5a351c;--w3:#8f5f39}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}}:root[data-theme=dark]{color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+img,video{max-width:100%}ul{list-style:none;margin:0;padding:0}h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}p{margin:.5em 0}
+.wrap{width:min(1080px,100%);margin:0 auto;padding:0 20px}section{scroll-margin-top:20px}
+a:focus-visible,button:focus-visible,summary:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.video{margin:0}.video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--card)}figcaption,small{color:var(--soft);font-size:14px}
+.buttons{display:flex;flex-wrap:wrap;gap:16px}.buttons>div{display:flex;flex-direction:column;gap:6px;align-items:center}
+.btn{font-family:inherit;font-size:17px;font-weight:600;line-height:1;min-height:50px;padding:0 24px;border-radius:12px;border:2px dashed var(--accent);background:transparent;color:var(--fg);cursor:not-allowed}.btn.main{background:var(--accent);color:var(--on)}
+.theme{position:absolute;top:14px;right:16px;z-index:9;font:inherit;font-size:14px;min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+summary{cursor:pointer;font-weight:600;min-height:48px;padding:8px 0;line-height:1.35;display:flex;align-items:center;gap:10px;list-style:none}summary::-webkit-details-marker{display:none}summary:before{content:"+";color:var(--accent);font-size:24px;line-height:1;flex:none;width:20px}details[open] summary:before{content:"-"}details p{margin:0 0 16px 30px}
+details{border-bottom:1px solid var(--line)}mark{background:#f3d37a;color:#241a08;padding:0 5px;border-radius:4px}footer{color:var(--soft);font-size:15px;padding:40px 20px 60px;text-align:center}
+.only-dark{display:none!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .only-light{display:none!important}:root:not([data-theme=light]) .only-dark{display:block!important}}
+:root[data-theme=dark] .only-light{display:none!important}:root[data-theme=dark] .only-dark{display:block!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+.hero{padding:84px 0 0;text-align:center;background:radial-gradient(60% 70% at 50% 20%,color-mix(in srgb,var(--accent) 16%,transparent),transparent)}
+.brand{letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent);font-size:15px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,7vw,74px);margin:12px 0}.lead{font-size:20px;max-width:600px;margin:0 auto 34px;color:var(--soft)}
+.carts{display:flex;justify-content:center;align-items:flex-end;gap:18px;padding:0 20px;max-width:1080px;margin:0 auto}.carts li{flex:1 1 0;max-width:170px;min-width:0}
+.cart{display:flex;flex-direction:column;min-height:150px;padding:8px 12px 14px;border-radius:14px 14px 5px 5px;text-decoration:none;color:#33251a;background:linear-gradient(100deg,rgba(255,255,255,.22),transparent 30%,rgba(0,0,0,.18)),var(--c);box-shadow:inset 0 0 0 2px rgba(0,0,0,.18),0 8px 10px -4px rgba(0,0,0,.4);transition:transform .22s ease-out}
+.cart i{font-style:italic;font-weight:700;font-size:13px;line-height:1.2;color:#fff;text-align:center;padding:4px 0 8px}.cart>span{flex:1;display:grid;place-items:center;background:#fdf6e6;border-radius:6px;font:700 18px/1.2 Georgia,serif;text-align:center;padding:10px 4px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2)}
+.cart:hover,.cart:focus-visible{transform:translateY(-12px)}
+.plank{height:34px;border-radius:4px;background:repeating-linear-gradient(91deg,transparent 0 22px,rgba(0,0,0,.09) 22px 24px,transparent 24px 61px),linear-gradient(var(--w3),var(--w1) 30%,var(--w2));box-shadow:0 14px 18px -8px rgba(0,0,0,.45)}
+section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,40px);margin-bottom:22px}.frame{padding:14px;border-radius:14px;background:linear-gradient(160deg,var(--w3),var(--w1) 45%,var(--w2));box-shadow:0 16px 30px -14px rgba(0,0,0,.5)}.frame video{border-radius:6px}
+.frame+p,.note{color:var(--soft)}.frame figcaption{color:#f7e9d4;padding-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:18px}.grid li,.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}.grid h3{font:700 20px/1.25 Georgia,serif}
+.badge{display:inline-block;margin-top:8px;padding:2px 12px;border-radius:99px;background:color-mix(in srgb,var(--accent) 16%,var(--card));font-weight:600;font-size:14px}.badge.beta{background:#f0b44c;color:#2b1a05}
+.get .buttons{justify-content:center}.get{text-align:center}
+@media(max-width:640px){.carts{flex-wrap:wrap;gap:14px 10px}.carts li{flex:0 0 calc(33.33% - 7px);max-width:none}.cart{min-height:112px;padding:5px 7px 9px}.cart>span{font-size:15px}.cart i{font-size:11px}.hero{padding-top:76px}section{padding-top:48px}}
+
+.rows article{display:grid;grid-template-columns:1fr 1.25fr;gap:36px;align-items:center;margin-bottom:30px}.rows article:nth-child(even){grid-template-columns:1.25fr 1fr}.rows article:nth-child(even) .txt{order:2}.rows h3{font:700 26px/1.2 Georgia,serif}.rows .frame img{display:block;width:100%;height:auto;border-radius:6px}
+.rows .pair{display:flex;justify-content:center;align-items:center;gap:26px;padding:22px}.rows .pair{align-items:flex-end}.rows .pair img{width:66%;max-width:none}.rows .pair img+img{width:24%}.rows .pair{gap:5%}
+.small{margin-top:6px}
+@media(max-width:640px){.rows article,.rows article:nth-child(even){grid-template-columns:1fr;gap:14px;margin-bottom:34px}.rows article:nth-child(even) .txt{order:0}
+.carts{display:grid;grid-template-columns:repeat(6,1fr);gap:0 10px}.carts li{grid-column:span 2;grid-row:1}.carts li:nth-child(4){grid-column:2/4;grid-row:3}.carts li:nth-child(5){grid-column:4/6;grid-row:3}.carts li:nth-child(n+4){padding-top:26px}
+.carts:before{content:"";grid-column:1/-1;grid-row:2;height:26px;margin:0 -20px;background:repeating-linear-gradient(91deg,transparent 0 22px,rgba(0,0,0,.09) 22px 24px,transparent 24px 61px),linear-gradient(var(--w3),var(--w1) 30%,var(--w2));box-shadow:0 10px 12px -8px rgba(0,0,0,.45)}.plank{height:26px}}
+
+.guide{max-width:760px}.guide h1{font-size:clamp(32px,5vw,52px);margin:0 0 10px}.guide h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}.guide section{padding-top:40px}
+.guide ol{margin:0;padding-left:1.4em}.guide ol li{margin:0 0 14px;padding-left:4px}.guide ol li::marker{color:var(--accent);font-weight:700}
+code{font:15px/1.4 ui-monospace,Consolas,monospace;background:color-mix(in srgb,var(--accent) 12%,var(--card));padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+a{color:var(--accent)}a.btn{display:inline-flex;align-items:center;text-decoration:none;cursor:pointer;border-style:solid}
+.top{padding:70px 0 0}.back{font-weight:600;text-decoration:none}.dl{margin:22px 0 6px}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}@media(max-width:640px){thead tr,tbody tr{display:grid;grid-template-columns:1fr 1.5fr;column-gap:14px;border-bottom:1px solid var(--line)}thead th:first-child{display:none}th,td{border:0;padding:8px 0}tbody th{grid-column:1/-1;padding-bottom:0;color:var(--accent)}}.guide ul.pts{list-style:disc;padding-left:1.4em}.pts li{margin:0 0 10px}.guide h3{margin:20px 0 4px;font-size:19px}
+</style></head>
+<body><button type="button" id="theme" class="theme">Light / dark</button>
+<main class="wrap guide"><div class="top"><p><a class="back" href="./">&larr; CartShelf</a></p>
+<h1>A Knulli front end for the Anbernic RG SP</h1>
+<p>CartShelf is a free, open source front end for handhelds that run <a href="https://knulli.org">Knulli</a>. Your games stand on a shelf as cartridges, discs and cards. Pick one, watch it slide into the slot, and play.</p>
+<p class="dl"><a class="btn main" href="https://github.com/CartShelf/CartShelf/releases/latest/download/cartshelf.zip">Download for handhelds</a></p>
+<small>Free beta for Knulli · <a href="install.html">How to install</a> · <a href="patch-notes.html">What&rsquo;s new</a></small></div>
+
+<section><h2>What you get</h2><ul class="pts">
+<li><b>A shelf for every system.</b> Game Boy, Game Boy Advance, SNES, Genesis, Nintendo DS, N64, PlayStation, Dreamcast, PICO-8, arcade, Ports and more, each with its own cart, disc or card.</li>
+<li><b>3D carts and discs</b> that turn as you scroll, with your own label pictures or art found over Wi-Fi.</li>
+<li><b>A menu inside your games.</b> Press MENU to change settings, remap buttons or quit.</li>
+<li><b>Quick ways to a game.</b> Search, sorting, favorites, recent games and jumping by letter.</li>
+<li><b>Games over Wi-Fi.</b> Copy them into one folder from a computer and CartShelf puts each on its shelf.</li>
+<li><b>Updates over Wi-Fi,</b> and it asks before it installs one.</li>
+</ul></section>
+
+<section><h2>CartShelf and EmulationStation</h2>
+<p>Knulli starts with EmulationStation as its menu. CartShelf is another menu for the same games. You can open it from Ports, or make it the first thing you see at power-on and turn that off again later.</p>
+<div class="tbl"><table><thead><tr><th scope="col"></th><th scope="col">EmulationStation</th><th scope="col">CartShelf</th></tr></thead><tbody>
+<tr><th scope="row">How games look</th><td>Lists and themes</td><td>Each game is a cartridge, disc or card on a shelf, with its own label</td></tr>
+<tr><th scope="row">Emulators, cores and saves</th><td>Knulli&rsquo;s own</td><td>The same ones: CartShelf starts games through Knulli</td></tr>
+<tr><th scope="row">Controls and hotkeys</th><td>Set in Knulli</td><td>Knulli&rsquo;s still work, and you can change buttons per game or per system</td></tr>
+<tr><th scope="row">Themes</th><td>Many to download</td><td>Built-in looks you can change: wall, wood, stickers, cart colours</td></tr>
+<tr><th scope="row">How long it has been around</th><td>Many years</td><td>New in 2026, still a beta</td></tr>
+</tbody></table></div></section>
+
+<section><h2>Which handhelds it runs on</h2>
+<p>It is made for and tested on the <b>Anbernic RG SP</b>. It also fits 640x480 screens like the RG35XX SP&rsquo;s. Other Knulli handhelds are untested, so tell us how it goes.</p>
+<p>This version needs Knulli. It doesn&rsquo;t run on Anbernic&rsquo;s stock system, muOS or ArkOS.</p></section>
+
+<section><h2>Common questions</h2>
+<h3>Does it come with games?</h3><p>No. It includes no games, BIOS files or emulators. You bring your own.</p>
+<h3>Will I lose my saves or settings?</h3><p>Your games, saves and emulators stay where Knulli keeps them. Back up your games card before you install anything new.</p>
+<h3>Can I go back to Knulli&rsquo;s own menu?</h3><p>Yes. Turn off Start at power-on in CartShelf and restart. The <a href="install.html">install guide</a> also explains how to remove it.</p>
+<h3>Is it free?</h3><p>Yes. It is under the GPL-3.0-or-later licence, and the <a href="https://github.com/CartShelf/CartShelf">source code is on GitHub</a>.</p>
+<p class="note">CartShelf is independent. It is not affiliated with Knulli, Anbernic or any console maker.</p></section>
+</main>
+<footer><p><a href="./" style="color:var(--accent)">CartShelf home</a> · <a href="install.html" style="color:var(--accent)">Install guide</a> · <a href="patch-notes.html" style="color:var(--accent)">Release notes</a> · <a href="https://github.com/CartShelf/CartShelf" style="color:var(--accent)">Source code</a></p><p>This page uses no cookies and no trackers. GitHub, which hosts it, keeps the IP addresses of visitors in its logs.</p></footer>
+<script>(function(){var r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)');
+function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':mq.matches}
+document.getElementById('theme').addEventListener('click',function(){r.setAttribute('data-theme',dark()?'light':'dark')})})();</script></body></html>
