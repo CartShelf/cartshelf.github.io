@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; media-src data:; base-uri 'none'; form-action 'none'">
-<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Your games, back on the shelf</title>
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>CartShelf patch notes</title>
 <meta name="description" content="A shelf for your own games. Pick a cart, watch it slide into the slot, and play."><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzNhMjYxYSIvPjxnPjxyZWN0IHg9IjYiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZTA1ODRiIi8+PHJlY3QgeD0iMTEiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZjBiNDRjIi8+PHJlY3QgeD0iMTYiIHk9IjExIiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzRmYTg4YSIvPjxyZWN0IHg9IjIxIiB5PSIxMCIgd2lkdGg9IjQiIGhlaWdodD0iMTMiIGZpbGw9IiM1NTgwYzkiLz48cmVjdCB4PSI0IiB5PSIyMyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjIiIGZpbGw9IiNmNGVhZDgiLz48L2c+PC9zdmc+"><style>:root{color-scheme:light;--bg:#f9f5ed;--fg:#33251a;--soft:#6d5a49;--card:#fffdf8;--line:#e0d2bd;--accent:#8a4b1c;--on:#fffaf0;--w1:#7a4d2c;--w2:#5a351c;--w3:#8f5f39}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}}:root[data-theme=dark]{color-scheme:dark;--bg:#1d1611;--fg:#f4e9d9;--soft:#c3b09b;--card:#2a2019;--line:#47372a;--accent:#eab06c;--on:#25170b;--w1:#5d3a20;--w2:#3c2413;--w3:#6f482b}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
 img,video{max-width:100%}ul{list-style:none;margin:0;padding:0}h1,h2,h3{line-height:1.15;margin:0;text-wrap:balance}p{margin:.5em 0}
@@ -37,26 +37,24 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 .notes li{padding:9px 0;border-bottom:1px solid var(--line)}.k{display:inline-block;min-width:62px;text-align:center;padding:1px 9px;border-radius:99px;font-size:14px;color:#fff}.k.New{background:#2f6b4f}.k.Better{background:#2f659e}.k.Fixed{background:#8a4b1c}.w{color:var(--soft);font-size:15px;margin-right:4px}
 .back{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-weight:600}.notes i{color:var(--soft)}
 </style></head>
-<!-- Design Patch notes. Draft, not published. The name is set in ONE place: the line below. The video shows the name too and would have to be remade. -->
-<script>var NAME = "CartShelf";</script>
 <body><button type="button" id="theme" class="theme">Light / dark</button><main class="wrap notes"><a class="back" href="./">Back to the shelf</a><section><h1>Patch notes</h1>
 <p>What changed for players, newest first. Everything here is in a test build that was made, or in the main code where it says so. Test builds are not public releases. Each line says where: <b>PC</b> (Windows), <b>Handheld</b> (Knulli), <b>Android</b> (phones).</p>
-<p>The app was called RetroShelf until 2026-11-28; it is now <b><span class="n">The app</span></b>, and the notes below use the new name.</p>
+<p>The app was called RetroShelf until 2026-11-28; it is now <b>CartShelf</b>, and the notes below use the new name.</p>
 </section><section><h2>Coming next</h2>
 <p>Written or being worked on, <b>not finished testing and not in the builds below</b>. Plans can change.</p>
 <ul>
-<li><b>PC:</b> fixes for <span class="n">The app</span> as the desktop background, with several displays, docking and sleep</li>
-<li><b>PC:</b> the screens may turn off again when you leave <span class="n">The app</span> alone</li>
+<li><b>PC:</b> fixes for CartShelf as the desktop background, with several displays, docking and sleep</li>
+<li><b>PC:</b> the screens may turn off again when you leave CartShelf alone</li>
 <li><b>PC:</b> sharper video clips on labels</li>
 <li><b>PC, later Android:</b> sharper carts, labels and consoles</li>
 <li><b>PC, Handheld, Android:</b> safer settings files, so a file that can't be read for a moment doesn't cost you your settings</li>
 <li><b>PC, Handheld, Android:</b> play time that leaves out the hours a device was asleep</li>
-<li><b>PC:</b> a controller that drops while <span class="n">The app</span> is opening it no longer ends <span class="n">The app</span></li>
+<li><b>PC:</b> a controller that drops while CartShelf is opening it no longer ends CartShelf</li>
 </ul>
 </section><section><h2>Known issues</h2>
 <ul>
 <li><b>PC:</b> the desktop background is off by default and not ready: it can turn itself off or lose its place when displays change.</li>
-<li><b>PC:</b> while <span class="n">The app</span> is open, the screens don't go off and Windows doesn't lock by itself.</li>
+<li><b>PC:</b> while CartShelf is open, the screens don't go off and Windows doesn't lock by itself.</li>
 <li><b>PC:</b> full screen always goes to the first display. Video clips on labels look soft.</li>
 <li><b>PC:</b> a controller that comes or goes can interrupt another one.</li>
 <li><b>PC, Handheld, Android:</b> play time can count hours when the device was asleep with a game open.</li>
@@ -67,7 +65,7 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 </section><section><h2>2026-11-23, evening: main code</h2>
 <p><i>Android 20039. Not in a Windows or Handheld build yet.</i></p>
 <ul>
-<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> as the desktop background, on a display you choose (off; see Known issues)</li>
+<li><b class="k New">New</b> <span class="w">PC</span> CartShelf as the desktop background, on a display you choose (off; see Known issues)</li>
 <li><b class="k New">New</b> <span class="w">PC, Android</span> Shuffle can deal colours too</li>
 <li><b class="k New">New</b> <span class="w">Android</span> the Cart Editor and the Desk Editor made for fingers; pinch and turn a sticker</li>
 <li><b class="k New">New</b> <span class="w">Android</span> a list of the cores your games need</li>
@@ -114,18 +112,18 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 </section><section><h2>2026-11-23, night: Windows 0.2.13 and 0.2.14, Handheld update, Android 20025 to 20026</h2>
 <ul>
 <li><b class="k New">New</b> <span class="w">PC, Android</span> mixed shelves at real-life sizes; Shuffle shapes deals every game a cart or disc of its own</li>
-<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> pauses when it is hidden; new walnut icons, one for the Scrape Helper too</li>
+<li><b class="k New">New</b> <span class="w">PC</span> CartShelf pauses when it is hidden; new walnut icons, one for the Scrape Helper too</li>
 <li><b class="k New">New</b> <span class="w">Android</span> a START menu for fingers, our own icon and start picture, Jump back in as a list</li>
 <li><b class="k New">New</b> <span class="w">Android</span> choose the ROM folder in the app, with steps before the first game and a reason when none are found</li>
 <li><b class="k Better">Better</b> <span class="w">Android</span> much faster drawing; coming back doesn't draw everything again</li>
-<li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> <span class="n">The app</span> says so when a change can't be saved</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld, Android</span> CartShelf says so when a change can't be saved</li>
 <li><b class="k Fixed">Fixed</b> <span class="w">Android</span> games get their launch details, also with RetroArch from the Play Store</li>
 <li><b class="k Fixed">Fixed</b> <span class="w">PC, Handheld, Android</span> "Use for all" on the colour page changes only the colours</li>
 <li><b class="k Fixed">Fixed</b> <span class="w">Handheld</span> a picked cart shape no longer respaces All Games, Favorites and others</li>
 </ul>
 </section><section><h2>2026-11-22: Windows up to 0.2.12, first Android tests</h2>
 <ul>
-<li><b class="k New">New</b> <span class="w">PC</span> <span class="n">The app</span> for Windows, with your installed Steam, Epic and Minecraft games and eight newer systems, started in your own emulators. It can read an ES-DE setup without changing it</li>
+<li><b class="k New">New</b> <span class="w">PC</span> CartShelf for Windows, with your installed Steam, Epic and Minecraft games and eight newer systems, started in your own emulators. It can read an ES-DE setup without changing it</li>
 <li><b class="k New">New</b> <span class="w">PC</span> an installer, a window / borderless / full screen choice, and mouse control</li>
 <li><b class="k New">New</b> <span class="w">PC</span> Steam trailers and Epic covers on the shelf, each with its own switch</li>
 <li><b class="k New">New</b> <span class="w">PC, Handheld</span> folders of your own, All Games and New Games shelves, play time, filters, stars and play status</li>
@@ -137,7 +135,7 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b class="k New">New</b> <span class="w">PC</span> the Scrape Helper guides you step by step</li>
 <li><b class="k New">New</b> <span class="w">Android</span> the first full test app, starting games in RetroArch or some standalone emulators</li>
 <li><b class="k Better">Better</b> <span class="w">PC</span> drawn at 1280x720 and lighter on the computer when the screen stands still</li>
-<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> carts and consoles carry <span class="n">The app</span> wording only</li>
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> carts and consoles carry CartShelf wording only</li>
 <li><b class="k Better">Better</b> <span class="w">Handheld</span> quicker start, smoother pages, and Wi-Fi no longer freezes the screen</li>
 </ul>
 </section><section><h2>2026-11-21: the first code in this history</h2>
@@ -147,8 +145,7 @@ section{padding:64px 0 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,4
 <li><b class="k New">New</b> <span class="w">PC</span> the first Windows builds were begun; ROM Tools can check a library</li>
 <li><b class="k Better">Better</b> <span class="w">Handheld</span> every cart and console is drawn in code; older generated art is gone</li>
 <li><b class="k Better">Better</b> <span class="w">Handheld</span> the START menu has eight tiles and no scrolling pages</li>
-<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> a check tries every <span class="n">The app</span> setting on a copy of your settings</li></ul></section></main><footer><p>Programmed entirely by Claude (Anthropic&rsquo;s AI), shaped by one person&rsquo;s ideas.</p><p><span class="n">The app</span>. Questions and bug reports: <a href="https://github.com/CartShelf/CartShelf/issues">GitHub Issues</a></p><p>This page uses no cookies and no trackers. GitHub, which hosts it, keeps the IP addresses of visitors in its logs.</p></footer><script>document.querySelectorAll('.n').forEach(function(e){e.textContent=NAME});document.title=NAME+': your games, back on the shelf';
-(function(){var r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+<li><b class="k Better">Better</b> <span class="w">PC, Handheld</span> a check tries every CartShelf setting on a copy of your settings</li></ul></section></main><footer><p>Programmed entirely by Claude (Anthropic&rsquo;s AI), shaped by one person&rsquo;s ideas.</p><p>CartShelf. Questions and bug reports: <a href="https://github.com/CartShelf/CartShelf/issues">GitHub Issues</a></p><p>This page uses no cookies and no trackers. GitHub, which hosts it, keeps the IP addresses of visitors in its logs.</p></footer><script>(function(){var r=document.documentElement,mq=matchMedia('(prefers-color-scheme: dark)'),calm=matchMedia('(prefers-reduced-motion: reduce)');
 function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':mq.matches}
 function vids(){var n=dark()?'only-dark':'only-light';document.querySelectorAll('video').forEach(function(v){if(v.classList.contains(n)&&!calm.matches){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})}
 document.getElementById('theme').addEventListener('click',function(){r.setAttribute('data-theme',dark()?'light':'dark');vids()});
